@@ -1,0 +1,76 @@
+{
+  "chunks": [
+    "# Beta-Alanine Supplementation\n\n**Dosage**\n- 4–6 g/day, split into 2–4 doses to reduce tingling (paresthesia)\n- Loading phase: 2–4 weeks for maximal muscle carnosine increase\n\n**Performance effects**\n- Improves high-intensity exercise capacity (60–240 seconds duration)\n- Buffers hydrogen ions → delays fatigue\n- Best evidence in sprint cycling, rowing, combat sports\n\n**Limitations**\n- No benefit for very short (<30 sec) or very long (>25 min) events\n- Individual variability in response\n\n**References**\n- JISSN position stand on beta-alanine (2015)",
+    "# Caffeine for Sports Performance\n\n**Dosage**\n- Effective range: 3–6 mg/kg body weight, ~60 min before exercise\n- Lower doses (1–3 mg/kg) still enhance alertness and endurance\n- Avoid >9 mg/kg: increases risk of side effects\n\n**Performance benefits**\n- Endurance: ↑ time-to-exhaustion, ↓ perceived exertion\n- High-intensity: modest benefits\n- Cognitive: ↑ alertness, decision-making\n\n**Safety/side effects**\n- Insomnia, GI upset, anxiety at higher doses\n- Individual variability in metabolism (CYP1A2 gene)\n- Avoid late-evening use\n\n**References**\n- JISSN caffeine position stand (2020)\n- EFSA caffeine intake report (2015)",
+    "# Carbohydrate Needs and Timing for Athletes\n\n**Daily intake**\n- Endurance athletes: 5–7 g/kg/day for moderate training\n- Heavy training/competition: 7–10 g/kg/day\n- Extreme prolonged events: up to 12 g/kg/day\n\n**Pre-exercise**\n- 1–4 g/kg carbohydrate 1–4 hours before exercise\n- Low-fiber, easily digested foods to reduce GI distress\n\n**During exercise**\n- 30–60 g/hour for sessions 1–2.5 hours\n- Up to 90 g/hour (multiple transportable carbs: glucose+fructose) for >2.5 hours\n\n**Post-exercise**\n- 1–1.2 g/kg/hour during the first 4 hours of recovery\n- Combine with protein (~0.3 g/kg) to optimize glycogen + muscle repair\n\n**References**\n- IOC consensus on sports nutrition (2018)\n- JISSN carbohydrate position stand (2018)",
+    "# Role of Dietary Fat in Athletes\n\n**Daily intake**\n- General: 20–35% of total calories from fat\n- Avoid <15% as it can reduce hormone function\n\n**Quality**\n- Emphasize mono- and polyunsaturated fats (olive oil, nuts, seeds, avocados, fatty fish)\n- Limit saturated fat and trans fat\n\n**Performance relevance**\n- Fat is the major fuel at low–moderate intensities\n- High-fat ketogenic diets reduce glycogen use but impair high-intensity performance\n- Omega-3s (EPA, DHA): support recovery, reduce inflammation\n\n**References**\n- ISSN position stand on diets and body composition (2017)\n- FAO/WHO fat intake recommendations",
+    "# Hydration and Electrolyte Guidelines\n\n**Pre-exercise**\n- 4 hours before: 5–7 ml/kg body weight water \n- If urine remains dark, add 3–5 ml/kg 2 hours before\n\n**During exercise**\n- Fluid intake goal: 0.4–0.8 L/hour, adjusted for sweat rate and environment \n- For sessions >60 minutes: include sodium 300–600 mg/L \n- Use sports drinks with 6–8% carbohydrate to maintain energy in endurance events\n\n**Post-exercise**\n- Replace 125–150% of fluid lost (measure via body mass change) \n- Include sodium in recovery fluids to restore plasma volume \n- Monitor urine colour as a practical hydration marker\n\n**Special considerations**\n- Heat and humidity ↑ fluid + sodium needs \n- Overhydration can cause hyponatremia (avoid plain water only in long events)\n\n**References**\n- ACSM position stand: Fluid replacement (2007) \n- GSSI Sports Science Exchange (2006)",
+    "# Protein for Strength & Endurance Athletes\n- General: 1.4–2.0 g/kg body weight/day for most trained athletes.\n- Timing: Distribute across 3–5 meals; ~0.3 g/kg/meal, include leucine-rich sources.\n- Energy deficit (cutting): drift to upper end of range.",
+    "# Recovery Strategies in Athletes\n\n**Nutrition**\n- Carb: 1–1.2 g/kg/hr for 4 hrs post-exercise\n- Protein: 20–40 g high-quality within 2 hrs\n- Fluids: 125–150% of body mass lost in exercise\n\n**Sleep**\n- Aim: 7–9 hrs/night; naps can aid recovery\n- Poor sleep ↓ reaction time, decision-making, strength\n\n**Other modalities**\n- Cold water immersion: may reduce soreness but can blunt long-term adaptation if overused\n- Compression garments: small benefit for soreness perception\n- Active recovery (light cycling, swimming): ↑ blood flow, reduces stiffness\n\n**References**\n- IOC consensus on recovery strategies (2018)\n- Sleep in athletes review (2017)",
+    "# Creatine Monohydrate (Evidence-Based Use)\n\n**Dosage**\n- Standard: 3–5 g/day (maintenance) \n- Optional loading: 20 g/day split into 4 doses for 5–7 days, then 3–5 g/day \n- Taken with carbohydrate/protein may enhance uptake\n\n**Performance benefits**\n- Increases phosphocreatine stores → improved high-intensity performance \n- Supports lean mass and strength gains in resistance training \n- May aid recovery from intense bouts\n\n**Safety and contraindications**\n- Well-studied, generally safe in healthy adults \n- Contraindicated in renal disease (consult clinician) \n- Ensure adequate hydration to reduce cramping risk\n\n**Other notes**\n- No consistent evidence for endurance benefits \n- Different forms (e.g., creatine ethyl ester) show no advantage over monohydrate\n\n**References**\n- JISSN position stand on creatine (2007) \n- Systematic review of creatine supplementation (2017)",
+    "# Vegan and Vegetarian Athletes: Key Considerations\n\n**Protein**\n- Aim: 1.6–2.2 g/kg/day\n- Use complementary proteins (legumes + grains)\n- Soy, seitan, lentils, beans, pea protein isolate = high-quality sources\n\n**Micronutrients of concern**\n- Vitamin B12: supplement essential (25–100 mcg/day)\n- Iron: ↑ intake by 80% vs omnivores; combine with vitamin C\n- Zinc: higher plant intakes may be required\n- Omega-3: use algae oil for EPA/DHA\n\n**Performance**\n- Plant-based diets support health and recovery if well planned\n- Ensure adequate calories to meet energy demands\n\n**References**\n- Position of the Academy of Nutrition and Dietetics on vegetarian diets (2016)\n- JISSN guidelines on plant protein",
+    "# Warm-Up and Cool-Down Guidelines\n\n**Warm-up**\n- Duration: 10–20 minutes\n- Start general (light aerobic: jog, cycle) → progress to dynamic movements\n- Include mobility drills, sport-specific patterns\n- Benefits: ↑ muscle temperature, neural activation, injury prevention\n\n**Cool-down**\n- 5–10 min light aerobic activity\n- Stretching: static holds (20–30 sec) can aid flexibility\n- Evidence for recovery benefits is limited, but promotes relaxation and gradual HR reduction\n\n**References**\n- British Journal of Sports Medicine review (2018)\n- ACSM exercise guidelines"
+  ],
+  "meta": [
+    {
+      "doc_id": 0,
+      "title": "Beta Alanine",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Beta Alanine.md"
+    },
+    {
+      "doc_id": 1,
+      "title": "Caffeine Performace",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Caffeine Performace.md"
+    },
+    {
+      "doc_id": 2,
+      "title": "Carbohydrates Timing",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Carbohydrates Timing.md"
+    },
+    {
+      "doc_id": 3,
+      "title": "Fats in Sports",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Fats in Sports.md"
+    },
+    {
+      "doc_id": 4,
+      "title": "Hydration Basics",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Hydration Basics.md"
+    },
+    {
+      "doc_id": 5,
+      "title": "Nutrition Guidelines",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Nutrition Guidelines.md"
+    },
+    {
+      "doc_id": 6,
+      "title": "Recovery Strategies",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Recovery Strategies.md"
+    },
+    {
+      "doc_id": 7,
+      "title": "Supplements Creatine",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Supplements Creatine.md"
+    },
+    {
+      "doc_id": 8,
+      "title": "Vegan Nutrition",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Vegan Nutrition.md"
+    },
+    {
+      "doc_id": 9,
+      "title": "Warmup Cooldown",
+      "section": "chunk_0",
+      "path": "kb\\clean\\Warmup Cooldown.md"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "758886d457ca406c83ccbbba68291817",
+  "title": "How much daily protein should a strength…",
+  "messages": [
+    {
+      "role": "user",
+      "content": "How much daily protein should a strength athlete target per kg?",
+      "ts": "2025-10-04T15:53:23Z"
+    },
+    {
+      "role": "assistant",
+      "content": "1.4–2.0 g/kg body weight/day [Nutrition Guidelines • General]",
+      "ctx": [
+        {
+          "text": "Nutrition Guidelines\n\n# Protein for Strength & Endurance Athletes\n- General: 1.4–2.0 g/kg body weight/day for most trained athletes.\n- Timing: Distribute across 3–5 meals; ~0.3 g/kg/meal, include leucine-rich sources.\n- Energy deficit (cutting): drift to upper end of range.",
+          "doc_id": "Nutrition Guidelines",
+          "title": "Nutrition Guidelines",
+          "section": "chunk_0",
+          "path": "C:\\projects\\wil-rag\\kb\\clean\\Nutrition Guidelines.md"
+        },
+        {
+          "text": "Caffeine Performace\n\n# Caffeine for Sports Performance\n\n**Dosage**\n- Effective range: 3–6 mg/kg body weight, ~60 min before exercise\n- Lower doses (1–3 mg/kg) still enhance alertness and endurance\n- Avoid >9 mg/kg: increases risk of side effects\n\n**Performance benefits**\n- Endurance: ↑ time-to-exhaustion, ↓ perceived exertion\n- High-intensity: modest benefits\n- Cognitive: ↑ alertness, decision-making\n\n**Safety/side effects**\n- Insomnia, GI upset, anxiety at higher doses\n- Individual variability in metabolism (CYP1A2 gene)\n- Avoid late-evening use\n\n**References**\n- JISSN caffeine position stand (2020)\n- EFSA caffei",
+          "doc_id": "Caffeine Performace",
+          "title": "Caffeine Performace",
+          "section": "chunk_0",
+          "path": "C:\\projects\\wil-rag\\kb\\clean\\Caffeine Performace.md"
+        },
+        {
+          "text": "Hydration Basics\n\n# Hydration and Electrolyte Guidelines\n\n**Pre-exercise**\n- 4 hours before: 5–7 ml/kg body weight water  \n- If urine remains dark, add 3–5 ml/kg 2 hours before  \n\n**During exercise**\n- Fluid intake goal: 0.4–0.8 L/hour, adjusted for sweat rate and environment  \n- For sessions >60 minutes: include sodium 300–600 mg/L  \n- Use sports drinks with 6–8% carbohydrate to maintain energy in endurance events  \n\n**Post-exercise**\n- Replace 125–150% of fluid lost (measure via body mass change)  \n- Include sodium in recovery fluids to restore plasma volume  \n- Monitor urine colour as a practical hydration m",
+          "doc_id": "Hydration Basics",
+          "title": "Hydration Basics",
+          "section": "chunk_0",
+          "path": "C:\\projects\\wil-rag\\kb\\clean\\Hydration Basics.md"
+        },
+        {
+          "text": "Vegan Nutrition\n\nry if well planned\n- Ensure adequate calories to meet energy demands\n\n**References**\n- Position of the Academy of Nutrition and Dietetics on vegetarian diets (2016)\n- JISSN guidelines on plant protein",
+          "doc_id": "Vegan Nutrition",
+          "title": "Vegan Nutrition",
+          "section": "chunk_1",
+          "path": "C:\\projects\\wil-rag\\kb\\clean\\Vegan Nutrition.md"
+        }
+      ],
+      "ts": "2025-10-04T15:53:23Z",
+      "mode": "rag",
+      "k": 4,
+      "latency": 11.411473751068115,
+      "refusal": false
+    }
+  ]
+}
